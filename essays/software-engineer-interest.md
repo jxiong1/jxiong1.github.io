@@ -7,7 +7,7 @@ date: 2026-09-17
 published: true
 labels:
   - Software Engineer
-  - Javascript
+  - JavaScript
   - Software developement
 ---
 

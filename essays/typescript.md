@@ -7,7 +7,7 @@ date: 2026-09-10
 published: true
 labels:
   - TypeScript
-  - Javascript
+  - JavaScript
   - Software developement
 ---
 
