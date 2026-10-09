@@ -12,6 +12,11 @@ labels:
   - UI Frameworks
 ---
 
+<figure class="figure float-start pe-4" style="width: 400px;">
+  <img src="../img/uhm_bootstrap.png" class="figure-img img-fluid rounded" alt="Webpage built with Bootstrap 5">
+  <figcaption class="figure-caption">Figure 1: An UHM webpage layout I recreated using Bootstrap 5.</figcaption>
+</figure>
+
 ## The Purpose of UI Frameworks
 
 The process of learning the user interface framework may be as complex as learning a programming language. It requires memorizing many classes, grids, and components. Yet HTML and CSS are natively supported in browsers. So why do developers use Bootstrap 5? The hours spent on studying the framework are well-invested due to the following aspects.
@@ -51,9 +56,6 @@ This drastically reduces the need to write custom `.css` files. With shorter, st
 When I started working with web development, Bootstrap 5 was my main framework. I remember that at first, I couldn’t grasp all the utility classes, and I thought it would be much easier to write my own CSS code. However, subsequently, I discovered how it helps when there is a need to create HTML code. It actively reduces the amount of time you spend on developing sites by providing a lot of useful classes and simplifying the process of creating your own CSS code. The framework helped me a lot when I needed to build HTML blocks.
 
 The most essential moment that made me realize the benefits of Bootstrap 5 was probably the moment I understood the framework as a whole. Actually, it is not necessary to memorize the Bootstrap classes. Instead, it is possible to treat their blocks as “words” in a programming language and build your pages block by block. This way, there is no need to configure anything or write additional CSS code for centering elements or creating a responsive design — it is all built into the framework.
-
-![Webpage Built with Bootstrap 5](../img/uhm_bootstrap.png)
-<figcaption><em>Figure 1: A webpage layout I built using Bootstrap 5.</em></figcaption>
 
 ## My Current Approach to Web Development
 
