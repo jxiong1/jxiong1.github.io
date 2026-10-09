@@ -14,9 +14,9 @@ labels:
 
 ## The Purpose of UI Frameworks
 
-Learning a UI framework can feel almost as complicated as learning a new programming language. Memorizing hundreds of class names, grid systems, and component structures takes real time and effort. Given that raw HTML and native CSS are built directly into every browser, it is reasonable to question why developers bother using tools like Bootstrap 5. However, the time invested yields key software engineering benefits:
+The process of learning the user interface framework may be as complex as learning a programming language. It requires memorizing many classes, grids, and components. Yet HTML and CSS are natively supported in browsers. So why do developers use Bootstrap 5? The hours spent on studying the framework are well-invested due to the following aspects.
 
-- **Development Speed and Shortcuts:** Building responsive layouts from scratch requires writing extensive boilerplate CSS, testing multiple screen sizes, and managing cross-browser quirks. Frameworks provide built-in shortcuts that drastically speed up the development process. For example, centering a container with vertical padding in raw CSS versus Bootstrap 5:
+- **Development Speed and Shortcuts:** Building responsive layouts from scratch usually involves writing lots of boilerplate css, trying out different screen widths and cross-browser testing. Frameworks abstract away some of the rework by giving you classes that do most of the heavy lifting. Here's an example of trying to center a div both vertically and horizontally with some padding. First with raw css, then with bootstrap 5.
 
 ```html
 <!-- Raw CSS approach requires a separate stylesheet with custom selectors -->
@@ -30,7 +30,7 @@ Learning a UI framework can feel almost as complicated as learning a new program
 
 This shortcut approach eliminates constant context-switching between HTML and CSS files, saving significant time during page construction.
 
-- **Standardization and Code Maintainability:** When multiple developers work on a custom CSS codebase without strict conventions, stylesheets quickly become bloated with duplicate rules, specificity conflicts, and dead code. UI frameworks establish a standardized vocabulary across team members:
+- **Standardization and Code Maintainability:** When more than one developer works on a custom CSS codebase they have to follow some conventions otherwise stylesheets will bloat with duplicated rules. UI frameworks give a standard vocabulary so that everyone uses the same terms:
 
 ```html
 <!-- Every team member uses the same standardized grid classes -->
@@ -42,18 +42,18 @@ This shortcut approach eliminates constant context-switching between HTML and CS
 
 This drastically reduces the need to write custom `.css` files. With shorter, standardized codebases, onboarding new team members is effortless and long-term maintenance becomes much faster.
 
-- **Thinking in Block Structures:** Rather than managing abstract visual rules like floats, margins, and flex properties in an external sheet, frameworks allow developers to treat layout design as assembling modular blocks. The markup clearly expresses its layout intent directly where the HTML lives.
+- **Thinking in Block Structures:** The frameworks let you use some abstract visual rules (floats, margins, flex etc.) defined in an external file. Instead, you can think of your layout being built from modular blocks. The markup makes it clear what is going on in terms of layout.
 
-- **When Raw HTML and CSS Are Better:** Despite these advantages, frameworks are not a one-size-fits-all solution. Raw HTML and native CSS remain superior choices when building bespoke designs with unique visual identities (where overriding framework styles takes more work than writing custom code), performance-critical sites where extra framework weight is unacceptable, or small projects where native CSS Grid and Flexbox are already sufficient.
+- **When Raw HTML and CSS Are Better:** Despite the benefits, frameworks are not a panacea. Vanilla HTML/CSS is better when building custom UIs (where overriding framework classes is more effort than writing your own CSS), on performance-critical applications where the extra layer of abstractions is a problem, or for small projects, where the native CSS grid and flex are sufficient.
 
 ## My Experience with Bootstrap 5
 
-When I first began working with web development, Bootstrap 5 was the primary framework I used. At first, the sheer number of utility classes felt overwhelming, and I wondered if writing custom CSS would simply be easier. However, I soon realized how much time it saved me when working on HTML structures. The utility classes offered immense help by providing shortcuts that streamlined repetitive tasks and drastically reduced the time it took to finish building a page layout.
+When I started working with web development, Bootstrap 5 was my main framework. I remember that at first, I couldn’t grasp all the utility classes, and I thought it would be much easier to write my own CSS code. However, subsequently, I discovered how it helps when there is a need to create HTML code. It actively reduces the amount of time you spend on developing sites by providing a lot of useful classes and simplifying the process of creating your own CSS code. The framework helped me a lot when I needed to build HTML blocks.
 
-The true turning point in my understanding came when the framework "clicked" for me. Instead of trying to memorize class names individually, I started seeing Bootstrap as a block structure. It became a way of simply "saying what I mean" directly inside the HTML markup. Needing a responsive grid or centered layout was no longer a matter of writing custom rules in a separate file; I could just assemble the blocks directly.
+The most essential moment that made me realize the benefits of Bootstrap 5 was probably the moment I understood the framework as a whole. Actually, it is not necessary to memorize the Bootstrap classes. Instead, it is possible to treat their blocks as “words” in a programming language and build your pages block by block. This way, there is no need to configure anything or write additional CSS code for centering elements or creating a responsive design — it is all built into the framework.
 
 ## My Current Approach to Web Development
 
-Moving forward, my goal is to leverage UI frameworks effectively without over-relying on them for every scenario. I continue to use Bootstrap 5 for rapid prototyping and collaborative projects because it provides shorter code and keeps layouts consistent across team members. At the same time, I am focusing on improving my understanding of native CSS so I can identify when a project genuinely benefits from a framework versus when raw, lightweight CSS is the better architectural choice. Balancing these two approaches will make me a more versatile and efficient developer.
+Moving forward, my plan is to exploit the UI frameworks, but not to depend on them for every case. I will continue to use Bootstrap 5 for faster prototyping and collaboration because it reduces the amount of code needed and standardizes the code across the team. However, I intend to develop my knowledge of native CSS and know when to apply it instead of a framework. Thus, I will be able to choose the most appropriate tool for a specific situation and be more productive
 
 <small>AI Used for Grammar Corrections</small>
