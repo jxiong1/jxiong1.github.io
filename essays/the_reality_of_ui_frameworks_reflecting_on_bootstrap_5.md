@@ -52,6 +52,9 @@ When I started working with web development, Bootstrap 5 was my main framework. 
 
 The most essential moment that made me realize the benefits of Bootstrap 5 was probably the moment I understood the framework as a whole. Actually, it is not necessary to memorize the Bootstrap classes. Instead, it is possible to treat their blocks as “words” in a programming language and build your pages block by block. This way, there is no need to configure anything or write additional CSS code for centering elements or creating a responsive design — it is all built into the framework.
 
+![Webpage Built with Bootstrap 5](images/bootstrap-webpage.png)
+<figcaption><em>Figure 1: A webpage layout I built using Bootstrap 5.</em></figcaption>
+
 ## My Current Approach to Web Development
 
 Moving forward, my plan is to exploit the UI frameworks, but not to depend on them for every case. I will continue to use Bootstrap 5 for faster prototyping and collaboration because it reduces the amount of code needed and standardizes the code across the team. However, I intend to develop my knowledge of native CSS and know when to apply it instead of a framework. Thus, I will be able to choose the most appropriate tool for a specific situation and be more productive
