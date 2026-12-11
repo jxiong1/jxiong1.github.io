@@ -11,7 +11,7 @@ labels:
 - TypeScript
 ---
 
-<img width="400px" class="rounded float-start pe-4" src="../img/design-patterns/design_patterns.png">
+<img width="400px" class="rounded float-start pe-4" src="../img/design_patterns/design_patterns.jpg">
 
 Initially when learning how to code, my focus was largely on ensuring that code executed successfully to deliver required functionality. Rarely did I consider how various elements within a project interacted with each other – nor did I consider what a particular file might look like in six months’ time. Often I would directly retrieve data within a UI to satisfy requirements. To synchronise information between different areas of a project I would create arbitrary links to trigger updates. Whilst this works well for basic scripts and single files, as applications become more complex (or other people begin to work on your code), these arbitrary approaches lead to messy, duplicated code.
 
