@@ -63,4 +63,4 @@ As Artificial Intelligence becomes more widely adopted in both academia and indu
 
 From my experience in ICS 314, I learnt that AI does not replace software developers, and cannot automatically create good quality software for us. Rather, it can be used effectively to boost our capabilities. Using AI tools to help me to understand, test, auto-correct and produce documentation for my code, whilst carrying out key analysis tasks myself, allowed me to both learn and produce good quality software more effectively.
 
-*AI used for grammar check.*
+*AI used for grammar check and corrections.*
