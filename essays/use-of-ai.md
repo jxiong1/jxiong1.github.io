@@ -11,7 +11,7 @@ labels:
 - ICS 314
 ---
 
-<img width="400px" class="rounded float-start pe-4" src="../img/use-of-ai/image.jpg">
+<img width="380px" class="rounded float-start pe-4" src="../img/use-of-ai/image.jpg">
 
 ## I. Introduction
 
@@ -21,17 +21,17 @@ In recent years, AI has made great advances in understanding both human instruct
 
 Below is my personal experience with AI use in ICS 314:
 
-- Experience quizzes - In experience quizzes such as E18, I used AI to check the logic of my functional programming, since I was too used to object-oriented programming and had trouble understanding the logic behind it. I found that AI was really helpful in helping me visualize the logic behind functional programming by providing examples such as analogies. Eventually, I was able to do functional programming on my own without the help of AI.
-- Practice quizzes and quizzes - In practice quizzes, I asked AI for built-in functions in programming languages such as TypeScript that could help me complete the objective of the quiz more easily. I then asked for example use cases, used the function it recommended, and applied it on my own to complete the quiz.
-- Essays - I used AI to spell check. I also used it to generate README files after I finished writing the essay on later essays to save time.
-- Final project - AI was used extensively for generating test cases for Playwright testing. I also used it to answer questions I had regarding Vercel deployment and setting up databases.
-- Learning a concept / tutorial - AI was used to provide examples and analogies on specific concepts to help me visualize and see the applications.
-- Answering a question in class or in Discord - AI was not used to answer these questions because they are usually non-technical, which I rarely use AI for.
-- Asking or answering a SMART question - Since SMART questions are related to me rather than being technical, I did not use AI to create or answer them.
-- Coding example and Explaining code - Whenever I analyzed code from other people, I used AI to create examples and analogies to help me understand it better, and I was eventually able to pick up the concept and use it on my own.
-- Writing code - AI was used to create repetitive code, such as creating an array given a database or recreating another function with small tweaks that I’ve previously made.
-- Documenting code - AI was extremely useful for documenting code, especially on an assignment in which I already asked it for help, since it has all the necessary concepts to document code and generate a proper README file.
-- Quality assurance - I used AI to properly structure my code and fix ESLint errors, therefore saving some time that I can use for brainstorming and development during an assignment.
+- **Experience quizzes** - In experience quizzes such as E18, I used AI to check the logic of my functional programming, since I was too used to object-oriented programming and had trouble understanding the logic behind it. I found that AI was really helpful in helping me visualize the logic behind functional programming by providing examples such as analogies. Eventually, I was able to do functional programming on my own without the help of AI.
+- **Practice quizzes** and quizzes - In practice quizzes, I asked AI for built-in functions in programming languages such as TypeScript that could help me complete the objective of the quiz more easily. I then asked for example use cases, used the function it recommended, and applied it on my own to complete the quiz.
+- **Essays** - I used AI to spell check. I also used it to generate README files after I finished writing the essay on later essays to save time.
+- **Final project** - AI was used extensively for generating test cases for Playwright testing. I also used it to answer questions I had regarding Vercel deployment and setting up databases.
+- **Learning a concept / tutorial** - AI was used to provide examples and analogies on specific concepts to help me visualize and see the applications.
+- **Answering a question in class or in Discord** - AI was not used to answer these questions because they are usually non-technical, which I rarely use AI for.
+- **Asking or answering a SMART question** - Since SMART questions are related to me rather than being technical, I did not use AI to create or answer them.
+- **Coding example and Explaining code** - Whenever I analyzed code from other people, I used AI to create examples and analogies to help me understand it better, and I was eventually able to pick up the concept and use it on my own.
+- **Writing code** - AI was used to create repetitive code, such as creating an array given a database or recreating another function with small tweaks that I’ve previously made.
+- **Documenting code** - AI was extremely useful for documenting code, especially on an assignment in which I already asked it for help, since it has all the necessary concepts to document code and generate a proper README file.
+- **Quality assurance** - I used AI to properly structure my code and fix ESLint errors, therefore saving some time that I can use for brainstorming and development during an assignment.
 
 ## III. Impact on Learning and Understanding
 
