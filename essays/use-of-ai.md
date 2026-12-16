@@ -16,7 +16,7 @@ labels:
 ## I. Introduction
 
 In recent years, AI has made great advances in understanding both human instruction and performing specific tasks such as programming. This also triggered one of the greatest fears of AI, which is the possibility of taking over jobs such as software engineering. In my opinion, AI is a great tool that can be and should be used to achieve good quality software engineering. For example, in my ICS 314 class, I used it extensively to plan out, test, and ask questions regarding development, deployment, and the structure of building an application.
-<br>
+<br><br><br>
 
 ## II. Personal Experience with AI
 
