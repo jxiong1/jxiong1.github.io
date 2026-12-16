@@ -31,7 +31,7 @@ Below is my personal experience with AI use in ICS 314:
 - Coding example and Explaining code - Whenever I analyzed code from other people, I used AI to create examples and analogies to help me understand it better, and I was eventually able to pick up the concept and use it on my own.
 - Writing code - AI was used to create repetitive code, such as creating an array given a database or recreating another function with small tweaks that I’ve previously made.
 - Documenting code - AI was extremely useful for documenting code, especially on an assignment in which I already asked it for help, since it has all the necessary concepts to document code and generate a proper README file.
-- Quality assurance e.g. “What’s wrong with this code” or “Fix the ESLint errors in” - I used AI to properly structure my code and fix ESLint errors, therefore saving some time that I can use for brainstorming and development during an assignment.
+- Quality assurance - I used AI to properly structure my code and fix ESLint errors, therefore saving some time that I can use for brainstorming and development during an assignment.
 
 ## III. Impact on Learning and Understanding
 
