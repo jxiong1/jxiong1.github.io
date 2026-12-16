@@ -11,11 +11,12 @@ labels:
 - ICS 314
 ---
 
-<img width="380px" class="rounded float-start pe-4" src="../img/use-of-ai/image.jpg">
+<img width="400px" class="rounded float-start pe-4" src="../img/use-of-ai/image.jpg">
 
 ## I. Introduction
 
 In recent years, AI has made great advances in understanding both human instruction and performing specific tasks such as programming. This also triggered one of the greatest fears of AI, which is the possibility of taking over jobs such as software engineering. In my opinion, AI is a great tool that can be and should be used to achieve good quality software engineering. For example, in my ICS 314 class, I used it extensively to plan out, test, and ask questions regarding development, deployment, and the structure of building an application.
+<br>
 
 ## II. Personal Experience with AI
 
