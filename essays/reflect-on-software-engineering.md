@@ -15,7 +15,7 @@ labels:
 ## I. Introduction
 
 Now that we are near the end of this semester, I’ve learned a lot more in my ICS 314 class regarding software engineering. My first thought on software engineering was that it’s all about coding, where a programmer writes a program that completes a specific task. Although this is partially true, I realized there’s more to it, specifically when it comes to planning and design, such as Agile Project Management and Design Patterns. Of everything we covered this semester, these two topics stood out the most, not just for building web apps, but also for how useful they are in any kind of project.
-<br><br><br>
+
 
 ## II. Agile Project Management
 
