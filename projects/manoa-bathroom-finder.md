@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: img/manoa-bathroom-finder/image.png
+image: img/manoa-bathroom-finder/landing.png
 title: "Manoa Bathroom Finder"
 date: 2026
 published: true
@@ -37,7 +37,7 @@ For Milestone 1 ([M1 Project board](https://github.com/orgs/manoa-bathroom-finde
 
 Across Milestones 2 and 3 ([M2](https://github.com/orgs/manoa-bathroom-finder/projects/5) and [M3 Project boards](https://github.com/orgs/manoa-bathroom-finder/projects/6)), we replaced local sample data with a shared **PostgreSQL** database managed through **Prisma**, separating static restroom records from variable community data. Modeling `Favorite`, `ConditionReport`, and `BathroomRequest` alongside our core restroom and review tables let users save favorites, post quick short-term condition updates without skewing overall star ratings, and propose new listings or hours corrections for admin approval.
 
-![](../img/manoa-bathroom-finder/directory-or-map.png)
+![](../img/manoa-bathroom-finder/map.png)
 
 On the UI side, keeping the landing page intact while putting interactive user features strictly inside `/dashboard` made navigation cleaner. We also connected the **Leaflet** campus map pins to actual restroom listings (grouping multiple floors at shared building locations), added opening and closing hours alongside an admin-only **Edit Restroom** shortcut on detail pages, and refined our directory filters by building, floor, room, type, stall count, renovation year, accessibility, and recent condition reports.
 
